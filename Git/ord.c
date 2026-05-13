@@ -147,9 +147,28 @@ void quickSort(int *vet, int ini, int fim) {
 }
 
 int particiona(int *vet, int ini, int fim) {
+    // implementando mediana de 3
+    int meio = (ini + fim) / 2;
+
+    int aux;
+    if (vet[ini] > vet[meio]) {
+        aux = vet[ini]; vet[ini] = vet[meio]; vet[meio] = aux;
+    }
+    if (vet[ini] > vet[fim]) {
+        aux = vet[ini]; vet[ini] = vet[fim]; vet[fim] = aux;
+    }
+    if (vet[meio] > vet[fim]) {
+        aux = vet[meio]; vet[meio] = vet[fim]; vet[fim] = aux;
+    }
+
+    aux = vet[meio];
+    vet[meio] = vet[ini];
+    vet[ini] = aux;
+
+    // Daqui para baixo, a lógica de partição continua a mesma 
     int pivo = vet[ini], pos = ini, aux1, aux2;
 
-    for (int i = ini+1; i <= fim; i++) {
+    for (int i = ini + 1; i <= fim; i++) {
         if (vet[i] < pivo) {
             pos++;
             if (i != pos) {
@@ -162,8 +181,7 @@ int particiona(int *vet, int ini, int fim) {
     aux2 = vet[pos];
     vet[pos] = vet[ini];
     vet[ini] = aux2;
+    
     return pos;
-} 
-// CASO EU QUISESSE DEFINIR O PIVÔ COMO OUTRO ELEMENTO QUE NÃO SEJA O 
-// INÍCIO, BASTA EU TROCAR TAL ELEMENTO COM O PRIMEIRO E UTILIZAR A 
-// MESMA LÓGICA ACIMA 
+}
+
