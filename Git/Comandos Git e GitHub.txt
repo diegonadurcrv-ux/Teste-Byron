@@ -1,0 +1,50 @@
+Comandos Git e GitHub
+
+
+git init
+iniciar novo projeto com git 
+
+git add <nome-arquivo>.
+add os arquivos que estão prontos para sem commitados
+
+git commit -m "mensagem commit"
+commit os arquivos no históricos 
+
+git log 
+mostra os últimos commit, log de alterações
+
+git status 
+como está o estado da nossa ramificação
+
+git diff
+mostra o que foi alterado
+o que tem de alteração na ramificação
+
+git merge 
+merge de ramificações, mescla ramificações
+para isso, eu devo estar na branch desejada para incluir a outra. Por exemplo, se eu estou na main, posso fazer "git merge branch-aleatoria" para incluir as alterações da branch-aleatoria na branch main
+
+git branch 
+mostra a branch atual
+
+git checkout <nome-branch>
+muda pra essa branch
+
+git checkout -b <nome-branch>
+cria uma nova branch com o nome escolhido
+
+git branch -b <nome-branch>
+cria uma nova branch a partir da branch atual que estamos
+
+git remote add origin <url>
+add um novo repositório remoto
+
+git push origin <nome-branch>
+empurra nossas alterações locais para o repositório remoto, pra cada branch
+
+git pull origin <nome-branch>
+pega as alterações do repositório remoto e joga para a máquina
+
+git fetch
+atualiza o novo histórico local de acordo com o histórico salvo no repositório 
+sincronização do local com o remoto
