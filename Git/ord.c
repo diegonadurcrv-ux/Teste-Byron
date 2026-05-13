@@ -100,18 +100,6 @@ met *insercao(int *vet, int tam) {
     }
     return m;
 }
-/*void insercao(int *vet, int tam) {
-    int aux, pos;
-    for (int i = 1; i < tam; i++) {
-        pos = i - 1;
-        aux = vet[i];
-        while (pos >= 0 && aux < vet[pos]) {
-            vet[pos + 1] = vet[pos];
-            pos--;
-        }
-        vet[pos + 1] = aux;
-    }
-} VERSÃO MAIS LIMPA SEM MÉTRICAS */
 
 void mergeSort(int *vet, int ini, int fim) {
     int meio = (fim+ini)/2;
